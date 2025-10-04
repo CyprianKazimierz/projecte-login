@@ -1,0 +1,28 @@
+ table {
+           width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        th {
+            background-color: #afb8afff; /* Color de fondo del encabezado */
+            color: white; /* Color del texto del encabezado */
+        }
+        .bg-user{
+            background-color: rgb(175, 174, 174);
+        }
+        .taulaAlumnes{
+            width: 20rem;
+            margin-left:2%;
+             
+        }
+      
